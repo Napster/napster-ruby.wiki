@@ -78,3 +78,8 @@ Some files may be added and removed over time, but the directory structure shoul
     ├── napster_spec.rb
     └── spec_helper.rb
 ```
+
+## Annotations 
+
+### napster.gemspec
+This file is what [rubygems.org](https://rubygems.org/) looks at in order to determine metadata about the Napster gem. You can add gem dependencies and development dependencies here. **Do not** use Gemfile to add new dependencies.
