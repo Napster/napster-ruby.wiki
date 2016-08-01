@@ -114,5 +114,5 @@ Bump the version here whenever a new version is released.
 ### lib/napster/models/*.rb
 The model classes are used to wrap the response body from Napster API. Example classes are `Artist`, `Album`, and `Tracks`. Some example like `Library` do not contain any data from responses, but it provides a namespace to other calls for `/me/library`.
 
-### spec/**/*.rb
+### spec/..
 This directory contains all files related to `rspec`. 
