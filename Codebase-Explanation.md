@@ -82,4 +82,8 @@ Some files may be added and removed over time, but the directory structure shoul
 ## Annotations 
 
 ### napster.gemspec
-This file is what [rubygems.org](https://rubygems.org/) looks at in order to determine metadata about the Napster gem. You can add gem dependencies and development dependencies here. **Do not** use Gemfile to add new dependencies.
+This file is what [rubygems.org](https://rubygems.org/) looks at in order to determine metadata about the Napster gem. You can add gem dependencies and development dependencies here. **Do not** use `Gemfile` to add new dependencies.
+
+### Gemfile
+Use `napster.gemspec` for all gem dependency management.
+
