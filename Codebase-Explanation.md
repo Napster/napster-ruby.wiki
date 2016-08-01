@@ -87,3 +87,29 @@ This file is what [rubygems.org](https://rubygems.org/) looks at in order to det
 ### Gemfile
 Use `napster.gemspec` for all gem dependency management.
 
+### lib/napster.rb
+All the new files introduced should be required here. Also if a gem (like `faraday` and `oj`) is used globally in the Napster gem, you can require the gem here.
+
+### lib/string_helper.rb
+This is a one-off module that's used to monkey patch a method for `String`.
+
+### lib/napster/client.rb
+The `Client` class is responsible for calling Naster API. To use, Napster gem, we begin by instantiating a client from the `Client` class. Authentications are made through a client. Also metadata and authenticated calls are all made through a client. The `Client` class has `get`, `put`, `post`, `delete` methods that are used to make requests to Napster API.
+
+### lib/napster/me.rb
+The `Me` class is responsible for calling all authenticated calls to Napster API that starts with `/me` namespace.
+
+### lib/napster/moniker.rb
+The `Moniker` module includes a method that can be used to validate IDs for Napster API.
+
+### lib/napster/request.rb
+The `Request` class creates a Faraday client used to make requests.
+
+### lib/napster/response_error.rb
+The `ResponseError` class is used when the client receives an error from Napster API. The `ResponseError` class inherits from `Faraday::Error`.
+
+### lib/napster/version.rb
+Bump the version here whenever a new version is released.
+
+
+
